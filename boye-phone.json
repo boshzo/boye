@@ -1,0 +1,42 @@
+{
+  "type": "script",
+  "enabled": true,
+  "name": "薄叶_我们总有很多要说_测试版0.8_链接版",
+  "id": "8af22320-8ad8-40c1-b6b1-c741b767ac86",
+  "content": "import 'https://testingcf.jsdelivr.net/gh/你的用户名/你的仓库名@main/index.js';",
+  "info": "",
+  "button": {
+    "enabled": true,
+    "buttons": [
+      {
+        "name": "手机",
+        "visible": true
+      },
+      {
+        "name": "查看消息",
+        "visible": true
+      },
+      {
+        "name": "回复消息",
+        "visible": true
+      },
+      {
+        "name": "语音通话",
+        "visible": true
+      },
+      {
+        "name": "朋友圈",
+        "visible": true
+      },
+      {
+        "name": "恢复手机外框",
+        "visible": false
+      }
+    ]
+  },
+  "data": {},
+  "export_with": {
+    "data": true,
+    "button": true
+  }
+}
